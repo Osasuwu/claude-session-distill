@@ -1,0 +1,43 @@
+# ============================================================
+# DATA-WALL — never commit extracted or raw session data.
+# Raw transcripts, the index store, and any exported datasets
+# stay local. Only synthetic, redacted test fixtures are tracked.
+# ============================================================
+*.jsonl
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+data/
+exports/
+*.export.json
+*.parquet
+
+# Synthetic, redacted fixtures are the ONLY transcripts allowed in git.
+!tests/fixtures/**/*.jsonl
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
